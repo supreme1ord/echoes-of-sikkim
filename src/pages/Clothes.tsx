@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Shirt, Users, Star, Calendar } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -265,12 +266,19 @@ const Clothes = () => {
             artistic legacy of the Himalayan people.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-3 rounded-lg font-semibold transition-colors">
-              Cultural Calendar
-            </button>
-            <button className="border border-border bg-background hover:bg-muted text-foreground px-8 py-3 rounded-lg font-semibold transition-colors">
-              Visit Monasteries
-            </button>
+          <Link 
+            to="/calendar" 
+            className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-3 rounded-lg font-semibold transition-colors"
+          >
+            Cultural Calendar
+          </Link>
+
+          <Link 
+            to="/monasteries" 
+            className="border border-border bg-background hover:bg-muted text-foreground px-8 py-3 rounded-lg font-semibold transition-colors"
+          >
+            Visit Monasteries
+          </Link>
           </div>
         </div>
       </section>

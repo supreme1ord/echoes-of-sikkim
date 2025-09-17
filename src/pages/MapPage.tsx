@@ -15,6 +15,8 @@ const MapPage = () => {
       coordinates: { lat: 27.3124, lng: 88.7303 },
       district: "East Sikkim",
       established: 1966,
+      mapLink: "https://maps.app.goo.gl/kuYtHCcuPKJyPgBm9",
+      wiki: "https://en.wikipedia.org/wiki/Rumtek_Monastery",
       significance: "Largest monastery in Sikkim",
       description: "The main seat of the Karma Kagyu lineage, known as the 'Dharma Chakra Centre'.",
       highlights: ["Golden Stupa", "Sacred Black Crown", "Buddhist Institute"],
@@ -28,6 +30,8 @@ const MapPage = () => {
       coordinates: { lat: 27.2850, lng: 88.2501 },
       district: "West Sikkim",
       established: 1705,
+      mapLink: "https://maps.app.goo.gl/ckfN7cyqrBoKgktA8",
+      wiki: "https://en.wikipedia.org/wiki/Pemayangtse_Monastery",
       significance: "Premier Nyingma monastery",
       description: "One of the oldest monasteries with stunning views of Kangchenjunga.",
       highlights: ["Ancient sculptures", "Kangchenjunga views", "Pure lineage tradition"],
@@ -41,6 +45,8 @@ const MapPage = () => {
       coordinates: { lat: 27.2833, lng: 88.2167 },
       district: "West Sikkim",
       established: 1641,
+      mapLink: "https://maps.app.goo.gl/o3BwpTQeRAX7QRrg8",
+      wiki: "https://en.wikipedia.org/wiki/Tashiding_Monastery",
       significance: "Sacred purification site",
       description: "Hilltop monastery believed to cleanse sins of pilgrims.",
       highlights: ["Bhumchu Festival", "Hilltop location", "Sacred water ceremony"],
@@ -54,6 +60,8 @@ const MapPage = () => {
       coordinates: { lat: 27.3389, lng: 88.6167 },
       district: "East Sikkim",
       established: 1909,
+      mapLink: "https://maps.app.goo.gl/ACMFN7uXSdTMD5r68",
+      wiki: "https://en.wikipedia.org/wiki/Enchey_Monastery",
       significance: "Capital region monastery",
       description: "Important Nyingma center known for its annual Cham dances.",
       highlights: ["Cham dances", "Capital city location", "Annual festivals"],
@@ -67,13 +75,31 @@ const MapPage = () => {
       coordinates: { lat: 27.2167, lng: 88.5833 },
       district: "South Sikkim",
       established: 1768,
+      mapLink: "https://maps.app.goo.gl/m3PfZJ3bbA7mCJGZ8",
+      wiki: "https://en.wikipedia.org/wiki/Ralang_Monastery",
       significance: "Kagyu school center",
       description: "Famous for its Kagyed dance and ancient Buddhist traditions.",
       highlights: ["Kagyed dance", "Ancient manuscripts", "Cultural preservation"],
       nearbyAttractions: ["Ravangla", "Buddha Park"],
       bestTime: "March to June, September to December",
       duration: "2 hours"
+    },
+    {
+      id: "labrang",
+      name: "Labrang Monastery",
+      coordinates: { lat: 27.4189, lng: 88.5814 },
+      district: "North Sikkim",
+      established: 1814,
+      mapLink: "https://maps.app.goo.gl/xKAMK8pgha6Li5R58",
+      wiki: "https://en.wikipedia.org/wiki/Labrang_Monastery,_Sikkim",
+      significance: "Nyingma sect center",
+      description: "Built in memory of Latsun Chembo of Kongpo, Tibet, Labrang Monastery is a prominent Nyingma Buddhist monastery in North Sikkim. It stands out for its well-preserved wooden structure and serene surroundings.",
+      highlights: ["Bronze statue of Karma Guru", "Traditional Tibetan architecture", "Peaceful meditation environment"],
+      nearbyAttractions: ["Phodong Monastery", "Tumlong Ruins", "Singhik Viewpoint"],
+      bestTime: "March to June",
+      duration: "1–2 hours"
     }
+
   ];
 
   const touristSpots = [
@@ -278,12 +304,15 @@ const MapPage = () => {
                         </div>
 
                         <div className="flex gap-3 pt-4">
-                          <Button className="flex-1">
-                            <Navigation className="h-4 w-4 mr-2" />
-                            Get Directions
+                          <Button asChild className="flex-1">
+                             <a href={monastery.mapLink} target="_blank" rel="noopener noreferrer">
+                               Get Directions
+                               </a>
                           </Button>
-                          <Button variant="outline" className="flex-1">
+                          <Button asChild variant="outline" className="flex-1">
+                            <a href={monastery.wiki} target="_blank" rel="noopener noreferrer">
                             Learn More
+                            </a>
                           </Button>
                         </div>
                       </CardContent>

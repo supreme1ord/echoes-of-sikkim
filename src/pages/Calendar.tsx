@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Calendar as CalendarIcon, Star, Users, MapPin } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -248,12 +249,18 @@ const Calendar = () => {
             to coincide with these spectacular celebrations.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-3 rounded-lg font-semibold transition-colors">
+          <Link
+          to="/transportation"
+          className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-3 rounded-lg font-semibold transition-colors"
+          >
               Transportation Guide
-            </button>
-            <button className="border border-border bg-background hover:bg-muted text-foreground px-8 py-3 rounded-lg font-semibold transition-colors">
-              Find Accommodations
-            </button>
+          </Link>
+          <Link
+          to="/map"
+          className="border border-border bg-background hover:bg-muted text-foreground px-8 py-3 rounded-lg font-semibold transition-colors"
+          >
+              View Map
+          </Link>
           </div>
         </div>
       </section>

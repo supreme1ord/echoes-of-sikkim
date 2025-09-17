@@ -23,6 +23,7 @@ const Transportation = () => {
       icon: Train,
       description: "Convenient rail connections to reach Sikkim",
       color: "bg-gradient-to-br from-blue-500/20 to-blue-600/10",
+      link: "https://www.irctc.co.in/nget/train-search",
       details: {
         overview: "The nearest railway station to Sikkim is New Jalpaiguri (NJP) in West Bengal, approximately 125 km from Gangtok.",
         routes: [
@@ -48,6 +49,7 @@ const Transportation = () => {
       icon: Bus,
       description: "Affordable bus services connecting major cities",
       color: "bg-gradient-to-br from-green-500/20 to-green-600/10",
+      link: "https://www.redbus.in/",
       details: {
         overview: "Multiple bus services operate from major cities to Sikkim via Siliguri and Gangtok.",
         routes: [
@@ -73,6 +75,7 @@ const Transportation = () => {
       icon: Plane,
       description: "Fastest way to reach Sikkim via Bagdogra Airport",
       color: "bg-gradient-to-br from-purple-500/20 to-purple-600/10",
+      link: "https://www.makemytrip.com/flights/",
       details: {
         overview: "Bagdogra Airport (IXB) is the nearest airport, 124 km from Gangtok. Pakyong Airport in Sikkim has limited flights.",
         routes: [
@@ -99,6 +102,7 @@ const Transportation = () => {
       icon: Hotel,
       description: "Comfortable accommodation options across Sikkim",
       color: "bg-gradient-to-br from-orange-500/20 to-orange-600/10",
+      link: "https://www.booking.com/",
       details: {
         overview: "Sikkim offers diverse accommodation from budget homestays to luxury resorts across all regions.",
         routes: [
@@ -224,10 +228,17 @@ const Transportation = () => {
                         </p>
                       </div>
 
-                      <Button className="w-full" size="lg">
-                        <ExternalLink className="h-4 w-4 mr-2" />
-                        Book {option.title.split(' ')[0]} Now
-                      </Button>
+                      <Button asChild className="w-full" size="lg">
+                        <a
+                          href={option.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                         <ExternalLink className="h-4 w-4 mr-2" />
+                         Book {option.title.split(" ")[0]} Now
+                       </a>
+                     </Button>
+
                     </CardContent>
                   </CollapsibleContent>
                 </Collapsible>
